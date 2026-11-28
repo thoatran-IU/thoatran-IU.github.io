@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: page title and description (shown in search results and browser tabs) -->
+  <!-- EDIT: "Tran Lab" is a working lab name; change it here, in the header/footer, and on every page -->
+  <title>Team · Tran Lab</title>
+  <meta name="description" content="Members of the Tran Lab at Indiana University School of Medicine, led by Thoa Tran, PhD.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Shared header: keep identical on every page (only aria-current changes) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9"/><text x="20" y="26" text-anchor="middle">TL</text></svg>
+        <span class="brand-text">
+          <span class="brand-name">Tran Lab</span>
+          <span class="brand-sub">Indiana University School of Medicine</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="team.html" aria-current="page">Team</a></li>
+          <li><a href="news.html">News</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Page heading ===== -->
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">People</span>
+        <h1 id="page-title">Team</h1>
+        <p class="lead">The people behind the Tran Lab, working across aptamer engineering, photodynamic therapy, and pancreatic cancer diagnostics.</p>
+      </div>
+    </section>
+
+    <div class="section">
+    <div class="container">
+
+      <!-- ===== Principal Investigator ===== -->
+      <!-- EDIT: PI card. To use a photo, replace the <svg> with
+           <img class="avatar" src="assets/img/thoa-tran.jpg" alt="Photo of Thoa Tran"> -->
+      <article class="card pi-card" aria-labelledby="pi-name">
+        <svg class="avatar" viewBox="0 0 180 180" role="img" aria-label="Initials avatar for Thoa Tran (photo placeholder)"><circle class="avatar-pi-bg" cx="90" cy="90" r="90"/><text class="avatar-pi-text" x="90" y="110" text-anchor="middle">TT</text></svg>
+        <div>
+          <span class="eyebrow">Principal Investigator</span>
+          <h2 id="pi-name">Thoa Tran, PhD</h2>
+          <p class="pi-role">Assistant Research Professor of Surgery, Indiana University School of Medicine</p>
+          <!-- EDIT: PI bio -->
+          <p>Thoa Tran is an Assistant Research Professor of Surgery at Indiana University School of Medicine, where her work aims to make cancer diagnosis and treatment more personal. She completed her PhD in 2017 in a nano-medical engineering laboratory, selecting and validating an RNA aptamer that can switch a photosensitizer&rsquo;s activity, an idea that still anchors the lab.</p>
+          <p>She then held a Research Professor Fellowship in the Korean Brain PLUS21 program at Korea University, led on-chip aptamer selection projects as a research scientist at LSTME in Busan, and directed research and grants at Aptagen LLC, where she ran the Apta-dynamic Lab. She is lead inventor on two patents, an Associate Editor of <em>Prabha Materials Science Letters</em>, and a co-founder of the Innovative Bioscience Group, and has chaired sessions and given invited talks at eight conferences in Singapore, South Korea, and Europe.</p>
+          <p class="pi-links">
+            <a href="#"><span class="ph">[Placeholder] email address</span></a>
+            <a href="https://scholar.google.com/citations?user=ohTYs4IAAAAJ&amp;hl=en">Google Scholar</a>
+            <a href="https://medicine.iu.edu/faculty/63593/tran-thoa">IU faculty profile</a>
+            <a href="publications.html">Publications</a>
+          </p>
+        </div>
+      </article>
+
+      <!-- ===== Postdoctoral Fellows ===== -->
+      <section class="team-section" id="postdocs" aria-labelledby="postdocs-h">
+        <h2 id="postdocs-h">Postdoctoral Fellows</h2>
+        <div class="member-grid">
+          <!-- EDIT: postdoctoral fellow 1. To use a photo, replace the <svg> with <img class="avatar" src="assets/img/name.jpg" alt="Photo of Name"> -->
+          <article class="card member">
+            <svg class="avatar" viewBox="0 0 96 96" role="img" aria-label="Photo placeholder"><circle class="avatar-bg" cx="48" cy="48" r="48"/><circle class="avatar-fg" cx="48" cy="38" r="16"/><path class="avatar-fg" d="M18 84c4-16 16-24 30-24s26 8 30 24z"/></svg>
+            <h3><span class="ph">[Placeholder] Name</span></h3>
+            <p class="member-role">Postdoctoral Fellow</p>
+            <p class="member-bio ph">[Placeholder] Two or three sentences: training background, current project, and research interests.</p>
+            <p class="member-email"><a href="#"><span class="ph">[Placeholder] email</span></a></p>
+          </article>
+
+          <!-- EDIT: postdoctoral fellow 2. To use a photo, replace the <svg> with <img class="avatar" src="assets/img/name.jpg" alt="Photo of Name"> -->
+          <article class="card member">
+            <svg class="avatar" viewBox="0 0 96 96" role="img" aria-label="Photo placeholder"><circle class="avatar-bg" cx="48" cy="48" r="48"/><circle class="avatar-fg" cx="48" cy="38" r="16"/><path class="avatar-fg" d="M18 84c4-16 16-24 30-24s26 8 30 24z"/></svg>
+            <h3><span class="ph">[Placeholder] Name</span></h3>
+            <p class="member-role">Postdoctoral Fellow</p>
+            <p class="member-bio ph">[Placeholder] Two or three sentences: training background, current project, and research interests.</p>
+            <p class="member-email"><a href="#"><span class="ph">[Placeholder] email</span></a></p>
+          </article>
+        </div>
+      </section>
+      <!-- ===== Graduate Students ===== -->
+      <section class="team-section" id="grad" aria-labelledby="grad-h">
+        <h2 id="grad-h">Graduate Students</h2>
+        <div class="member-grid">
+          <!-- EDIT: phd student 1. To use a photo, replace the <svg> with <img class="avatar" src="assets/img/name.jpg" alt="Photo of Name"> -->
+          <article class="card member">
+            <svg class="avatar" viewBox="0 0 96 96" role="img" aria-label="Photo placeholder"><circle class="avatar-bg" cx="48" cy="48" r="48"/><circle class="avatar-fg" cx="48" cy="38" r="16"/><path class="avatar-fg" d="M18 84c4-16 16-24 30-24s26 8 30 24z"/></svg>
+            <h3><span class="ph">[Placeholder] Name</span></h3>
+            <p class="member-role">PhD Student</p>
+            <p class="member-bio ph">[Placeholder] Program and year, current project, and research interests.</p>
+            <p class="member-email"><a href="#"><span class="ph">[Placeholder] email</span></a></p>
+          </article>
+
+          <!-- EDIT: phd student 2. To use a photo, replace the <svg> with <img class="avatar" src="assets/img/name.jpg" alt="Photo of Name"> -->
+          <article class="card member">
+            <svg class="avatar" viewBox="0 0 96 96" role="img" aria-label="Photo placeholder"><circle class="avatar-bg" cx="48" cy="48" r="48"/><circle class="avatar-fg" cx="48" cy="38" r="16"/><path class="avatar-fg" d="M18 84c4-16 16-24 30-24s26 8 30 24z"/></svg>
+            <h3><span class="ph">[Placeholder] Name</span></h3>
+            <p class="member-role">PhD Student</p>
+            <p class="member-bio ph">[Placeholder] Program and year, current project, and research interests.</p>
+            <p class="member-email"><a href="#"><span class="ph">[Placeholder] email</span></a></p>
+          </article>
+        </div>
+      </section>
+      <!-- ===== Research Staff ===== -->
+      <section class="team-section" id="staff" aria-labelledby="staff-h">
+        <h2 id="staff-h">Research Staff</h2>
+        <div class="member-grid">
+          <!-- EDIT: research technician 1. To use a photo, replace the <svg> with <img class="avatar" src="assets/img/name.jpg" alt="Photo of Name"> -->
+          <article class="card member">
+            <svg class="avatar" viewBox="0 0 96 96" role="img" aria-label="Photo placeholder"><circle class="avatar-bg" cx="48" cy="48" r="48"/><circle class="avatar-fg" cx="48" cy="38" r="16"/><path class="avatar-fg" d="M18 84c4-16 16-24 30-24s26 8 30 24z"/></svg>
+            <h3><span class="ph">[Placeholder] Name</span></h3>
+            <p class="member-role">Research Technician</p>
+            <p class="member-bio ph">[Placeholder] Role in the lab and areas of expertise.</p>
+            <p class="member-email"><a href="#"><span class="ph">[Placeholder] email</span></a></p>
+          </article>
+        </div>
+      </section>
+      <!-- ===== Undergraduate Researchers ===== -->
+      <section class="team-section" id="undergrad" aria-labelledby="undergrad-h">
+        <h2 id="undergrad-h">Undergraduate Researchers</h2>
+        <div class="member-grid">
+          <!-- EDIT: undergraduate researcher 1. To use a photo, replace the <svg> with <img class="avatar" src="assets/img/name.jpg" alt="Photo of Name"> -->
+          <article class="card member">
+            <svg class="avatar" viewBox="0 0 96 96" role="img" aria-label="Photo placeholder"><circle class="avatar-bg" cx="48" cy="48" r="48"/><circle class="avatar-fg" cx="48" cy="38" r="16"/><path class="avatar-fg" d="M18 84c4-16 16-24 30-24s26 8 30 24z"/></svg>
+            <h3><span class="ph">[Placeholder] Name</span></h3>
+            <p class="member-role">Undergraduate Researcher</p>
+            <p class="member-bio ph">[Placeholder] Major, class year, and project.</p>
+            <p class="member-email"><a href="#"><span class="ph">[Placeholder] email</span></a></p>
+          </article>
+
+          <!-- EDIT: undergraduate researcher 2. To use a photo, replace the <svg> with <img class="avatar" src="assets/img/name.jpg" alt="Photo of Name"> -->
+          <article class="card member">
+            <svg class="avatar" viewBox="0 0 96 96" role="img" aria-label="Photo placeholder"><circle class="avatar-bg" cx="48" cy="48" r="48"/><circle class="avatar-fg" cx="48" cy="38" r="16"/><path class="avatar-fg" d="M18 84c4-16 16-24 30-24s26 8 30 24z"/></svg>
+            <h3><span class="ph">[Placeholder] Name</span></h3>
+            <p class="member-role">Undergraduate Researcher</p>
+            <p class="member-bio ph">[Placeholder] Major, class year, and project.</p>
+            <p class="member-email"><a href="#"><span class="ph">[Placeholder] email</span></a></p>
+          </article>
+        </div>
+      </section>
+      <!-- ===== Alumni ===== -->
+      <section class="team-section" id="alumni" aria-labelledby="alumni-h">
+        <h2 id="alumni-h">Alumni</h2>
+        <!-- EDIT: one <li> per former member, most recent first -->
+        <ul class="alumni-list">
+          <li>
+            <span><strong class="ph">[Placeholder] Name</strong>, Former role</span>
+            <span class="alumni-years ph">[Years]</span>
+            <span class="alumni-now ph">[Placeholder] Now: position, institution</span>
+          </li>
+          <li>
+            <span><strong class="ph">[Placeholder] Name</strong>, Former role</span>
+            <span class="alumni-years ph">[Years]</span>
+            <span class="alumni-now ph">[Placeholder] Now: position, institution</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ===== Join us ===== -->
+      <section class="callout join" id="join" aria-labelledby="join-h">
+        <div>
+          <h2 id="join-h">Join us</h2>
+          <!-- EDIT: openings and how to apply -->
+          <p>We welcome motivated people who want to work at the interface of molecular engineering and cancer medicine.</p>
+          <ul>
+            <li><strong>Postdocs:</strong> <span class="ph">[Placeholder] current openings and funding</span></li>
+            <li><strong>Graduate students:</strong> <span class="ph">[Placeholder] relevant IU graduate programs and rotations</span></li>
+            <li><strong>Undergraduates:</strong> <span class="ph">[Placeholder] how to get involved, credit or paid positions</span></li>
+          </ul>
+        </div>
+        <div>
+          <p>To inquire, email Thoa Tran with a short note about your interests and a CV: <a href="#"><span class="ph">[Placeholder] email address</span></a></p>
+          <div class="btn-row join-actions">
+            <!-- EDIT: replace href="#" with mailto:your-address -->
+            <a class="btn btn-primary" href="#">Email the lab</a>
+            <a class="btn btn-ghost" href="index.html#research">Our research</a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+    </div>
+
+  </main>
+
+  <!-- ===== Shared footer: keep identical on every page ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Tran Lab</p><!-- EDIT: working lab name -->
+        <p>Principal Investigator: Thoa Tran, PhD<br>
+          Department of Surgery<br>
+          Indiana University School of Medicine<br>
+          980 W. Walnut Street, R3, Room 541C, Indianapolis, IN</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <p class="footer-heading">Pages</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="news.html">News</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-heading">Contact</p>
+        <!-- EDIT: email + profile links -->
+        <p><a href="#"><span class="ph">[Placeholder] email address</span></a><br>
+          <a href="index.html#contact">Location &amp; directions</a><br>
+          <a href="https://scholar.google.com/citations?user=ohTYs4IAAAAJ&amp;hl=en">Google Scholar</a><br>
+          <a href="https://medicine.iu.edu/faculty/63593/tran-thoa">IU faculty profile</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Tran Lab · Indiana University School of Medicine</p>
+    </div>
+  </footer>
+</body>
+</html>
