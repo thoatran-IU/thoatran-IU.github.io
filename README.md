@@ -12,7 +12,7 @@ There is no build step: every page is plain HTML that shares one stylesheet. Edi
 | --- | --- |
 | `index.html` | Homepage: hero/intro, research themes, latest news, contact and location |
 | `publications.html` | Publications grouped by year, with "Read paper", "Free full text" and PubMed links |
-| `team.html` | PI card, lab members by group, alumni, "Join us" |
+| `team.html` | Profile card for Thoa Tran, lab members by group, alumni, "Join us" |
 | `news.html` | News feed, newest first |
 | `assets/style.css` | All styling (colors, fonts, layout, dark mode) |
 | `assets/favicon.svg` | Browser-tab icon |
