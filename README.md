@@ -11,7 +11,7 @@ There is no build step: every page is plain HTML that shares one stylesheet. Edi
 | File | What it is |
 | --- | --- |
 | `index.html` | Homepage: hero/intro, research themes, latest news, contact and location |
-| `publications.html` | Publications grouped by year, with DOI and PubMed links |
+| `publications.html` | Publications grouped by year, with "Read paper", "Free full text" and PubMed links |
 | `team.html` | PI card, lab members by group, alumni, "Join us" |
 | `news.html` | News feed, newest first |
 | `assets/style.css` | All styling (colors, fonts, layout, dark mode) |
@@ -33,7 +33,7 @@ The header (logo + navigation) and footer are copied into each of the four HTML 
 
 **Homepage (`index.html`).** Edit the mission sentence under the "Tran Team" heading, the three research-theme cards, and the contact block (email, ZIP, directions). The "Latest news" block is a copy of the three newest items from `news.html`; update it whenever you add news. The network illustration in the hero is decorative and can be swapped for a lab photo (see the comment above it).
 
-**Publications (`publications.html`).** A comment above the list explains how to add a paper: copy one `<li class="pub">...</li>` block, paste it at the top of the right year (newest first), and edit it. Wrap lab members' names in `<strong>`. The optional tag line (Preprint, Review, Case report) can be deleted for ordinary articles. To add a PDF button, put the file in `assets/pdf/` and add `<a href="assets/pdf/file-name.pdf">PDF</a>` next to the DOI and PubMed links. For a new year, copy a whole `<section class="pub-year">` block, change its `id`, and add the year to the "Jump to year" links at the top.
+**Publications (`publications.html`).** A comment above the list explains how to add a paper: copy one `<li class="pub">...</li>` block, paste it at the top of the right year (newest first), and edit it. Wrap lab members' names in `<strong>`. The optional tag line (Preprint, Review, Case report) can be deleted for ordinary articles. To add a PDF button, put the file in `assets/pdf/` and add `<a href="assets/pdf/file-name.pdf">PDF</a>` next to the other links. Label links "Read paper" (journal), "Read preprint" (preprint server), "Free full text" (PubMed Central) and "PubMed"; whenever a preprint is available online, always link to it. For a new year, copy a whole `<section class="pub-year">` block, change its `id`, and add the year to the "Jump to year" links at the top.
 
 **Team (`team.html`).** Each person is one `<article class="card member">` block; copy it to add someone, delete it to remove someone. To use a real photo, add the image to `assets/img/` and replace the `<svg class="avatar" ...>` with `<img class="avatar" src="assets/img/name.jpg" alt="Photo of Name">` (square images work best). Move people who leave into the Alumni list. Edit openings in the "Join us" box at the bottom.
 
