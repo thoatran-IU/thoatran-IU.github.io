@@ -1,4 +1,4 @@
-# Tran Lab website
+# Tran Team website
 
 Static lab website for Thoa Tran, PhD (Indiana University School of Medicine), served by GitHub Pages from the repository root.
 
@@ -23,7 +23,7 @@ There is no build step: every page is plain HTML that shares one stylesheet. Edi
 - Look for `<!-- EDIT: ... -->` comments in the HTML. Each one sits just above a block you are likely to change.
 - Text still to be replaced is marked `[Placeholder]` and wrapped in `class="ph"`, which shows it with a pale highlight and a dashed underline. When you replace the text, delete the `ph` class too.
 - Links that still point to `#` are placeholders (mostly email addresses). Replace `href="#"` with the real target, for example `href="mailto:name@iu.edu"`.
-- "Tran Lab" is a working name. To rename the lab, search all four HTML files for `Tran Lab` and replace it.
+- "Tran Team" is a working name. To rename the lab, search all four HTML files for `Tran Team` and replace it.
 
 ## Header and footer (all pages)
 
@@ -31,7 +31,7 @@ The header (logo + navigation) and footer are copied into each of the four HTML 
 
 ## Page by page
 
-**Homepage (`index.html`).** Edit the mission sentence under the "Tran Lab" heading, the three research-theme cards, and the contact block (email, ZIP, directions). The "Latest news" block is a copy of the three newest items from `news.html`; update it whenever you add news. The network illustration in the hero is decorative and can be swapped for a lab photo (see the comment above it).
+**Homepage (`index.html`).** Edit the mission sentence under the "Tran Team" heading, the three research-theme cards, and the contact block (email, ZIP, directions). The "Latest news" block is a copy of the three newest items from `news.html`; update it whenever you add news. The network illustration in the hero is decorative and can be swapped for a lab photo (see the comment above it).
 
 **Publications (`publications.html`).** A comment above the list explains how to add a paper: copy one `<li class="pub">...</li>` block, paste it at the top of the right year (newest first), and edit it. Wrap lab members' names in `<strong>`. The optional tag line (Preprint, Review, Case report) can be deleted for ordinary articles. To add a PDF button, put the file in `assets/pdf/` and add `<a href="assets/pdf/file-name.pdf">PDF</a>` next to the DOI and PubMed links. For a new year, copy a whole `<section class="pub-year">` block, change its `id`, and add the year to the "Jump to year" links at the top.
 
