@@ -744,3 +744,27 @@ address { font-style: normal; }
   object-fit: cover; object-position: 50% 15%;
   border: 1px solid var(--line); box-shadow: var(--shadow);
 }
+
+/* ---------- Phone layout ---------- */
+@media (max-width: 640px) {
+  /* Header scrolls away on phones so it doesn't take up a third of the screen */
+  .site-header { position: static; }
+  html { scroll-padding-top: 16px; }
+
+  /* Hero: photo with the name card underneath, not on top */
+  .hero { padding-block: 32px 40px; }
+  .hero-grid { gap: 24px; }
+  .hero-art { max-width: 340px; width: 100%; margin-inline: auto; }
+  .hero-card {
+    position: static;
+    max-width: none;
+    margin-top: -8px;
+    text-align: center;
+    border-left: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+  }
+  .hero .btn-row, .hero-actions { flex-wrap: wrap; }
+
+  /* Team: center the PI photo */
+  .pi-card .avatar.pi-photo { width: 160px; height: 213px; margin-inline: auto; }
+}
