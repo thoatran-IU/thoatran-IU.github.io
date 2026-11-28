@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: page title and description (shown in search results and browser tabs) -->
+  <!-- EDIT: "Tran Team" is a working lab name; change it here, in the header/footer, and on every page -->
+  <title>News · Tran Team</title>
+  <meta name="description" content="News and updates from the Tran Team at Indiana University School of Medicine.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Shared header: keep identical on every page (only aria-current changes) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9"/><text x="20" y="26" text-anchor="middle">TT</text></svg>
+        <span class="brand-text">
+          <span class="brand-name">Tran Team</span>
+          <span class="brand-sub">Indiana University School of Medicine</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="news.html" aria-current="page">News</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Page heading ===== -->
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">Updates</span>
+        <h1 id="page-title">News</h1>
+        <p class="lead">Papers, preprints, people, and milestones from the Tran Team, newest first.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="News items">
+      <div class="container">
+        <!-- ================================================================
+             HOW TO ADD A NEWS ITEM
+             Copy one <li class="news-item"> ... </li> block and paste it at the TOP
+             of the current year's list (newest first). Update the <time datetime="YYYY-MM-DD">
+             value and visible date, the tag, the headline, and the one-line summary.
+             Then copy the 3 newest items into the "Latest news" block on index.html.
+             ================================================================ -->
+
+        <h2 class="news-year" id="n2026">2026</h2>
+        <ol class="news-list">
+          <li class="news-item">
+            <time class="news-date" datetime="2026-10">October 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag tag-paper">Preprint</span></div>
+              <h3>Single-cell and proteomic study of pancreatic neoplasia posted on medRxiv</h3>
+              <p>Our integrated single-cell and proteomic profiling identifies tissue markers that outperform established diagnostic markers in distinguishing pancreatic cancer from precursor lesions. <a href="publications.html#y2026">See publications</a>.</p>
+            </div>
+          </li>
+
+          <li class="news-item">
+            <time class="news-date" datetime="2026-09">September 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag tag-paper">Case report</span></div>
+              <h3>Case report on endoscopic chemoablation of a main-duct IPMN in <em>Journal of Surgical Case Reports</em></h3>
+              <p>A collaboration describing endoscopic-guided chemoablation of an inoperable main-duct intraductal papillary mucinous neoplasm.</p>
+            </div>
+          </li>
+
+          <li class="news-item">
+            <time class="news-date" datetime="2026-08">August 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag tag-paper">Preprint</span></div>
+              <h3>Blood-based signature for IPMN risk stratification posted on medRxiv</h3>
+              <p>A multi-institution study of blood markers of cytoskeletal and extracellular remodeling for assessing the risk of intraductal papillary mucinous neoplasms.</p>
+            </div>
+          </li>
+
+          <!-- EDIT: placeholder item -->
+          <li class="news-item">
+            <time class="news-date ph" datetime="2026-07">[Date] July 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag">Talk</span></div>
+              <h3><span class="ph">[Placeholder] Invited talk at a scientific conference</span></h3>
+              <p class="ph">[Placeholder] One sentence on the meeting, location, and topic of the talk.</p>
+            </div>
+          </li>
+
+          <!-- EDIT: confirm the publication month for this review, then move the item so the list stays in date order -->
+          <li class="news-item">
+            <time class="news-date" datetime="2026">2026 <span class="ph">[month to confirm]</span></time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag tag-paper">Review</span></div>
+              <h3>Review on aptamers in cancer therapy published in <em>Biomedicine &amp; Pharmacotherapy</em></h3>
+              <p>Why has clinical translation of aptamers lagged behind their preclinical promise? Our review examines the barriers and what it will take to close the gap. <a href="https://doi.org/10.1016/j.biopha.2026.119299">Read the article</a>.</p>
+            </div>
+          </li>
+
+          <!-- EDIT: placeholder item -->
+          <li class="news-item">
+            <time class="news-date ph" datetime="2026-03">[Date] March 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag">Team</span></div>
+              <h3><span class="ph">[Placeholder] Welcome to our new lab member</span></h3>
+              <p class="ph">[Placeholder] One sentence introducing the new member and their project.</p>
+            </div>
+          </li>
+
+          <!-- EDIT: placeholder item -->
+          <li class="news-item">
+            <time class="news-date ph" datetime="2026-01">[Date] January 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag">Award</span></div>
+              <h3><span class="ph">[Placeholder] Lab receives new grant award</span></h3>
+              <p class="ph">[Placeholder] One sentence about the award and the project it supports.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Shared footer: keep identical on every page ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Tran Team</p><!-- EDIT: working lab name -->
+        <p>Principal Investigator: Thoa Tran, PhD<br>
+          Department of Surgery<br>
+          Indiana University School of Medicine<br>
+          980 W. Walnut Street, R3, Room 541C, Indianapolis, IN</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <p class="footer-heading">Pages</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="news.html">News</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-heading">Contact</p>
+        <!-- EDIT: email + profile links -->
+        <p><a href="#"><span class="ph">[Placeholder] email address</span></a><br>
+          <a href="index.html#contact">Location &amp; directions</a><br>
+          <a href="https://scholar.google.com/citations?user=ohTYs4IAAAAJ&amp;hl=en">Google Scholar</a><br>
+          <a href="https://medicine.iu.edu/faculty/63593/tran-thoa">IU faculty profile</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Tran Team · Indiana University School of Medicine</p>
+    </div>
+  </footer>
+</body>
+</html>

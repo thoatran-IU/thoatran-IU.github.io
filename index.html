@@ -3,52 +3,259 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thoa Tran</title>
-  <meta name="description" content="Thoa Tran, Indiana University School of Medicine">
-  <style>
-    :root { --fg:#1d1d1f; --muted:#5f6368; --accent:#990000; --bg:#ffffff; --line:#e5e5e5; }
-    @media (prefers-color-scheme: dark) { :root { --fg:#ececec; --muted:#a0a0a0; --accent:#ff6b6b; --bg:#121212; --line:#2a2a2a; } }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.6; color:var(--fg); background:var(--bg); }
-    main { max-width: 760px; margin: 0 auto; padding: 48px 16px; }
-    header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
-    h1 { margin: 0 0 4px; font-size: 2.2rem; }
-    .affil { color: var(--muted); margin: 0; }
-    nav a { color: var(--accent); margin-right: 16px; text-decoration: none; }
-    h2 { color: var(--accent); font-size: 1.25rem; margin-top: 40px; }
-    .placeholder { color: var(--muted); font-style: italic; }
-    footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 16px; color: var(--muted); font-size: .9rem; }
-  </style>
+  <!-- EDIT: page title and description (shown in search results and browser tabs) -->
+  <!-- EDIT: "Tran Team" is a working lab name; change it here, in the header/footer, and on every page -->
+  <title>Tran Team · Indiana University School of Medicine</title>
+  <meta name="description" content="Tran Team, led by Thoa Tran, PhD, at Indiana University School of Medicine: aptamer engineering, tunable photodynamic therapy, and pancreatic cancer diagnostics.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <main>
-    <header>
-      <h1>Thoa Tran</h1>
-      <p class="affil">Indiana University School of Medicine</p>
-      <nav><a href="#bio">Bio</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
-    </header>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <section id="bio">
-      <h2>Bio</h2>
-      <p class="placeholder">[Placeholder] A short paragraph about your background, current position, and interests.</p>
+  <!-- ===== Shared header: keep identical on every page (only aria-current changes) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9"/><text x="20" y="26" text-anchor="middle">TT</text></svg>
+        <span class="brand-text">
+          <span class="brand-name">Tran Team</span>
+          <span class="brand-sub">Indiana University School of Medicine</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="news.html">News</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Department of Surgery · IU School of Medicine</span>
+          <h1 id="hero-title">Tran Team</h1>
+          <!-- EDIT: lab mission (one or two sentences) -->
+          <p class="lead">We work toward personalized cancer diagnosis and treatment. Our lab engineers aptamers, short nucleic acids that bind specific targets, as molecular switches for light-activated cancer therapy, and searches for markers that tell pancreatic cancer apart from its precursor lesions earlier and more reliably.</p>
+          <p class="hero-pi"><span class="rule" aria-hidden="true"></span><span>Principal Investigator <strong>Thoa Tran, PhD</strong></span></p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#research">Our research</a>
+            <a class="btn btn-ghost" href="team.html">Meet the team</a>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <!-- Decorative illustration (abstract network). Safe to remove or replace with a lab photo:
+               <img src="assets/img/lab.jpg" alt="Describe the photo"> -->
+          <svg viewBox="0 0 440 380" aria-hidden="true" focusable="false">
+            <circle class="art-halo" cx="240" cy="180" r="170"/>
+            <circle class="art-ring" cx="240" cy="180" r="128"/>
+            <g class="art-edge">
+              <path d="M150 120 L240 80 L330 130 L300 230 L200 260 L150 120"/>
+              <path d="M240 80 L240 180 L330 130"/>
+              <path d="M150 120 L240 180 L200 260"/>
+              <path d="M240 180 L300 230"/>
+              <path d="M330 130 L390 90"/>
+              <path d="M300 230 L370 280"/>
+              <path d="M150 120 L95 80"/>
+            </g>
+            <circle class="art-node-soft" cx="240" cy="180" r="34"/>
+            <circle class="art-node-solid" cx="240" cy="180" r="13"/>
+            <circle class="art-node" cx="150" cy="120" r="11"/>
+            <circle class="art-node" cx="240" cy="80" r="9"/>
+            <circle class="art-node" cx="330" cy="130" r="12"/>
+            <circle class="art-node" cx="300" cy="230" r="10"/>
+            <circle class="art-node" cx="200" cy="260" r="8"/>
+            <circle class="art-node-solid" cx="390" cy="90" r="6"/>
+            <circle class="art-node-solid" cx="370" cy="280" r="7"/>
+            <circle class="art-node-solid" cx="95" cy="80" r="5"/>
+          </svg>
+          <img class="hero-photo" src="assets/thoa-tran.webp" width="320" height="480" alt="Portrait of Thoa Tran, PhD">
+          <div class="hero-card">
+            <strong>Thoa Tran, PhD</strong>
+            <span>Assistant Research Professor of Surgery<br>Indiana University School of Medicine</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="research">
-      <h2>Research</h2>
-      <p class="placeholder">[Placeholder] Describe your research areas and current projects.</p>
+    <!-- ===== Research focus ===== -->
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="research-title">Research focus</h2>
+        </div>
+        <!-- EDIT: short overview of the research program -->
+        <p class="section-intro">Our work sits where molecular engineering meets clinical oncology. We discover and tune aptamers in the lab, use them to control where and how strongly a cancer therapy acts, and work with surgeons and clinical scientists to turn tissue, cyst-fluid, and blood measurements into better decisions for patients with pancreatic disease.</p>
+
+        <div class="card-grid">
+          <!-- EDIT: research theme 1 -->
+          <article class="card theme-card">
+            <div class="theme-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c0 6 10 6 10 12s-10 6-10 6"/><path d="M17 3c0 6-10 6-10 12s10 6 10 6"/><path d="M8.5 7h7M8.5 17h7"/></svg>
+            </div>
+            <span class="theme-num">THEME 01</span>
+            <h3>Aptamer discovery &amp; engineering</h3>
+            <p>We select DNA and RNA aptamers with SELEX and on-chip selection, then measure how they bind their targets (affinity, kinetics, and thermodynamics) so they can be built into reliable diagnostics and therapeutics.</p>
+          </article>
+
+          <!-- EDIT: research theme 2 -->
+          <article class="card theme-card">
+            <div class="theme-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+            </div>
+            <span class="theme-num">THEME 02</span>
+            <h3>Tunable photodynamic therapy</h3>
+            <p>Photodynamic therapy destroys cells with light-activated drugs. We design aptamer-regulated photosensitizers whose activity can be switched on or dialed down, aiming to concentrate the effect in tumor tissue and spare healthy cells.</p>
+          </article>
+
+          <!-- EDIT: research theme 3 -->
+          <article class="card theme-card">
+            <div class="theme-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+            </div>
+            <span class="theme-num">THEME 03</span>
+            <h3>Pancreatic cancer &amp; IPMN diagnostics</h3>
+            <p>Using single-cell and proteomic profiling of tissue, cyst fluid, and blood, we look for markers that separate pancreatic cancer from precursor lesions such as intraductal papillary mucinous neoplasms (IPMNs) and help stratify patient risk.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="publications">
-      <h2>Publications</h2>
-      <p class="placeholder">[Placeholder] List selected publications, or link to Google Scholar / PubMed.</p>
+    <!-- ===== Latest news (keep in sync with the top items on news.html) ===== -->
+    <section class="section section-alt" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="news-title">Latest news</h2>
+          <a class="arrow-link" href="news.html">All news</a>
+        </div>
+        <!-- EDIT: copy the 3 most recent items from news.html -->
+        <ol class="news-list">
+          <li class="news-item">
+            <time class="news-date" datetime="2026-10">October 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag tag-paper">Preprint</span></div>
+              <h3>Single-cell and proteomic study of pancreatic neoplasia posted on medRxiv</h3>
+              <p>Our integrated profiling identifies tissue markers that outperform established markers at distinguishing pancreatic cancer from precursor lesions. <a href="publications.html#y2026">See publications</a>.</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-09">September 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag tag-paper">Case report</span></div>
+              <h3>Case report on endoscopic chemoablation of a main-duct IPMN in <em>Journal of Surgical Case Reports</em></h3>
+              <p>A collaboration describing endoscopic-guided chemoablation for an inoperable main-duct IPMN.</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-08">August 2026</time>
+            <div class="news-body">
+              <div class="news-meta"><span class="tag tag-paper">Preprint</span></div>
+              <h3>Blood-based signature for IPMN risk stratification posted on medRxiv</h3>
+              <p>A multi-institution study of cytoskeletal and extracellular-remodeling markers in blood for assessing IPMN risk.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p class="placeholder">[Placeholder] Email, office address, and profile links (ORCID, LinkedIn, etc.).</p>
+    <!-- ===== Contact & location ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="contact-title">Contact &amp; location</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="card">
+            <!-- EDIT: address, email, phone (address from the IU faculty profile) -->
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div>
+                  <span class="contact-label">Lab address</span>
+                  <address>
+                    Tran Team<br>
+                    Indiana University School of Medicine<br>
+                    980 W. Walnut Street, R3, Room 541C<br>
+                    Indianapolis, IN <span class="ph">[ZIP]</span>
+                  </address>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg></span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <!-- EDIT: replace href="#" with mailto:your-address -->
+                  <a href="#"><span class="ph">[Placeholder] email address</span></a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+                <div>
+                  <span class="contact-label">Profiles</span>
+                  <a href="https://medicine.iu.edu/faculty/63593/tran-thoa">IU School of Medicine profile</a><br>
+                  <a href="https://scholar.google.com/citations?user=ohTYs4IAAAAJ&amp;hl=en">Google Scholar</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Visiting the lab</h3>
+            <!-- EDIT: directions, parking, building access -->
+            <p class="ph">[Placeholder] Short directions: nearest parking garage, building entrance, and how visitors check in.</p>
+            <p>Interested in joining? See <a href="team.html#join">open positions on the Team page</a>.</p>
+            <!-- EDIT: optionally replace this box with a campus map image or a link to a map -->
+            <div class="map-ph">[Placeholder] Campus map or building photo</div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer>&copy; 2026 Thoa Tran</footer>
   </main>
+
+  <!-- ===== Shared footer: keep identical on every page ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Tran Team</p><!-- EDIT: working lab name -->
+        <p>Principal Investigator: Thoa Tran, PhD<br>
+          Department of Surgery<br>
+          Indiana University School of Medicine<br>
+          980 W. Walnut Street, R3, Room 541C, Indianapolis, IN</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <p class="footer-heading">Pages</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="news.html">News</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-heading">Contact</p>
+        <!-- EDIT: email + profile links -->
+        <p><a href="#"><span class="ph">[Placeholder] email address</span></a><br>
+          <a href="index.html#contact">Location &amp; directions</a><br>
+          <a href="https://scholar.google.com/citations?user=ohTYs4IAAAAJ&amp;hl=en">Google Scholar</a><br>
+          <a href="https://medicine.iu.edu/faculty/63593/tran-thoa">IU faculty profile</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Tran Team · Indiana University School of Medicine</p>
+    </div>
+  </footer>
 </body>
 </html>
