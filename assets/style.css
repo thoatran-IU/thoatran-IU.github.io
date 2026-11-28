@@ -364,8 +364,9 @@ main { display: block; }
 
 @media (max-width: 860px) {
   .hero { padding-block: 48px 48px; }
+}
+@media (max-width: 640px) {
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
-  .hero-art { max-width: 460px; }
 }
 
 /* ---------- Cards ---------- */
@@ -732,9 +733,10 @@ address { font-style: normal; }
   object-fit: cover; object-position: 50% 18%;
 }
 /* Photo sits in the top-right corner of the hero on desktop */
-@media (min-width: 861px) {
-  .hero-art { align-self: start; justify-self: end; width: 300px; }
-  .hero-photo { width: 260px; }
+@media (min-width: 641px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr) auto; }
+  .hero-art { align-self: start; justify-self: end; width: clamp(180px, 26vw, 300px); }
+  .hero-photo { width: 100%; max-width: 260px; }
 }
 .hero-art .hero-card {
   position: static; max-width: none; margin-top: 20px; text-align: center;
