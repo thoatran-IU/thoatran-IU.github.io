@@ -344,13 +344,6 @@ main { display: block; }
 .hero-pi .rule { width: 28px; height: 2px; background: var(--accent); flex: none; }
 
 .hero-art { position: relative; }
-.hero-art svg { display: block; width: 100%; height: auto; }
-.art-halo { fill: var(--surface); stroke: var(--line); }
-.art-edge { stroke: var(--accent-line); stroke-width: 1.5; fill: none; }
-.art-node { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
-.art-node-solid { fill: var(--accent); }
-.art-node-soft { fill: var(--accent-soft); stroke: var(--accent-line); stroke-width: 1.5; }
-.art-ring { fill: none; stroke: var(--line-strong); stroke-dasharray: 3 6; }
 
 .hero-card {
   position: absolute;
@@ -733,11 +726,14 @@ address { font-style: normal; }
 .join-actions { margin-top: 0; }
 
 /* ---------- PI photo ---------- */
+.hero-art { display: flex; flex-direction: column; align-items: center; }
 .hero-photo {
-  position: absolute; left: 54.5%; top: 47.4%; transform: translate(-50%, -50%);
-  width: 44%; aspect-ratio: 1; height: auto; border-radius: 50%;
+  display: block; width: min(320px, 80%); aspect-ratio: 1; height: auto; border-radius: 50%;
   object-fit: cover; object-position: 50% 18%;
-  border: 6px solid var(--surface); box-shadow: var(--shadow);
+}
+.hero-art .hero-card {
+  position: static; max-width: none; margin-top: 20px; text-align: center;
+  border: 0; box-shadow: none; background: none; padding: 0;
 }
 .pi-card .avatar.pi-photo {
   width: 180px; height: 240px; border-radius: var(--radius);
@@ -754,15 +750,7 @@ address { font-style: normal; }
   /* Hero: photo with the name card underneath, not on top */
   .hero { padding-block: 32px 40px; }
   .hero-grid { gap: 24px; }
-  .hero-art { max-width: 340px; width: 100%; margin-inline: auto; }
-  .hero-card {
-    position: static;
-    max-width: none;
-    margin-top: -8px;
-    text-align: center;
-    border-left: 1px solid var(--line);
-    border-top: 3px solid var(--accent);
-  }
+  .hero-photo { width: min(240px, 70%); }
   .hero .btn-row, .hero-actions { flex-wrap: wrap; }
 
   /* Team: center the PI photo */
