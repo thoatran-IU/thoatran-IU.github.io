@@ -37,11 +37,11 @@ The header (logo + navigation) and footer are copied into each of the four HTML 
 
 **Team (`team.html`).** Each person is one `<article class="card member">` block; copy it to add someone, delete it to remove someone. To use a real photo, add the image to `assets/img/` and replace the `<svg class="avatar" ...>` with `<img class="avatar" src="assets/img/name.jpg" alt="Photo of Name">` (square images work best). Move people who leave into the Alumni list. Edit openings in the "Join us" box at the bottom.
 
-**News (`news.html`).** Copy one `<li class="news-item">...</li>` block and paste it at the top of the list. Update both the visible date and the `datetime="YYYY-MM-DD"` attribute. Tags are free text; `tag tag-paper` gives the crimson style used for papers. When a new year starts, add a new `<h2 class="news-year">` heading and `<ol class="news-list">` above the old one.
+**News (`news.html`).** Copy one `<li class="news-item">...</li>` block and paste it at the top of the list. Update both the visible date and the `datetime="YYYY-MM-DD"` attribute. Tags are free text; `tag tag-paper` gives the accent style used for papers. When a new year starts, add a new `<h2 class="news-year">` heading and `<ol class="news-list">` above the old one.
 
 ## Colors and fonts
 
-All colors are defined once at the top of `assets/style.css` (light mode) and again under `prefers-color-scheme: dark` (dark mode). The crimson accent is `--accent: #990000`. Fonts (Inter and Source Serif 4) load from Google Fonts; if they fail to load, the site falls back to system fonts.
+All colors are defined once at the top of `assets/style.css` (light mode) and again under `prefers-color-scheme: dark` (dark mode). The blue accent is `--accent: #1a4f8b`. Fonts (Inter and Source Serif 4) load from Google Fonts; if they fail to load, the site falls back to system fonts.
 
 ## Preview locally
 
