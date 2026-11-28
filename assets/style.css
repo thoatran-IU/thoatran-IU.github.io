@@ -344,13 +344,6 @@ main { display: block; }
 .hero-pi .rule { width: 28px; height: 2px; background: var(--accent); flex: none; }
 
 .hero-art { position: relative; }
-.hero-art svg { display: block; width: 100%; height: auto; }
-.art-halo { fill: var(--surface); stroke: var(--line); }
-.art-edge { stroke: var(--accent-line); stroke-width: 1.5; fill: none; }
-.art-node { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
-.art-node-solid { fill: var(--accent); }
-.art-node-soft { fill: var(--accent-soft); stroke: var(--accent-line); stroke-width: 1.5; }
-.art-ring { fill: none; stroke: var(--line-strong); stroke-dasharray: 3 6; }
 
 .hero-card {
   position: absolute;
@@ -733,14 +726,33 @@ address { font-style: normal; }
 .join-actions { margin-top: 0; }
 
 /* ---------- PI photo ---------- */
+.hero-art { display: flex; flex-direction: column; align-items: center; }
 .hero-photo {
-  position: absolute; left: 54.5%; top: 47.4%; transform: translate(-50%, -50%);
-  width: 44%; aspect-ratio: 1; height: auto; border-radius: 50%;
+  display: block; width: min(320px, 80%); aspect-ratio: 1; height: auto; border-radius: 50%;
   object-fit: cover; object-position: 50% 18%;
-  border: 6px solid var(--surface); box-shadow: var(--shadow);
+}
+.hero-art .hero-card {
+  position: static; max-width: none; margin-top: 20px; text-align: center;
+  border: 0; box-shadow: none; background: none; padding: 0;
 }
 .pi-card .avatar.pi-photo {
   width: 180px; height: 240px; border-radius: var(--radius);
   object-fit: cover; object-position: 50% 15%;
   border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+
+/* ---------- Phone layout ---------- */
+@media (max-width: 640px) {
+  /* Header scrolls away on phones so it doesn't take up a third of the screen */
+  .site-header { position: static; }
+  html { scroll-padding-top: 16px; }
+
+  /* Hero: photo with the name card underneath, not on top */
+  .hero { padding-block: 32px 40px; }
+  .hero-grid { gap: 24px; }
+  .hero-photo { width: min(240px, 70%); }
+  .hero .btn-row, .hero-actions { flex-wrap: wrap; }
+
+  /* Team: center the PI photo */
+  .pi-card .avatar.pi-photo { width: 160px; height: 213px; margin-inline: auto; }
 }
